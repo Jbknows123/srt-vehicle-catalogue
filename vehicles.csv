@@ -1,2 +1,923 @@
-model,name,image,count,tier
-full_bp_flyers,Full BP Flyers,,,Standard
+model,name,image,count,tier,vehicle_type,mods,common,source
+adder,Adder,,7,,Super,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+airbus,Airport Bus,,,,Service,,,Needs D99 check
+airtug,Airtug,,,,Utility,,,Needs D99 check
+akula,Akula,,,,Helicopter,Frame; Right fender; Livery,,Needs D99 check
+akuma,Akuma,,8,,Motorcycle,Exhaust,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+aleutian,Aleutian,,20,,Suv,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Trim B; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+alkonost,RO-86 Alkonost,,,,Plane,Front bumper; Right fender; Livery,,Needs D99 check
+alpha,Alpha,,12,,Sport,Spoiler; Front bumper; Side skirts; Exhaust; Hood,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+alphaz1,Alpha-Z1,,,,Plane,Front bumper; Livery,,Needs D99 check
+ambulance,Ambulance,,7,,Emergency,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+annihilator,Annihilator,,,,Helicopter,,,Needs D99 check
+annihilator2,Annihilator Stealth,,,,Helicopter,Frame; Livery,,Needs D99 check
+apc,APC,,,,Military,Right fender; Livery,,Needs D99 check
+arbitergt,Arbiter GT,,15,,Muscle,Spoiler; Front bumper; Exhaust; Frame; Hood; Shifter; Speakers; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+ardent,Ardent,,15,,Sport Classic,Spoiler; Front bumper; Rear bumper; Exhaust; Hood; Left fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+armytanker,Army Trailer,,,,Utility,,,Needs D99 check
+armytrailer,Army Trailer,,,,Utility,,,Needs D99 check
+armytrailer2,Army Trailer,,,,Utility,,,Needs D99 check
+asbo,Asbo,,18,,Compact,Spoiler; Front bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+asea,Asea,,14,,Sedan,Spoiler; Front bumper; Exhaust; Hood; Left fender; Right fender; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+asea2,Asea,,,,Sedan,,,Needs D99 check
+asterope,Asterope,,7,,Sedan,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+asterope2,Asterope GZ,,19,,Sedan,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Roof; Ornaments; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+astrale,Astrale,,16,,Sport Classic,Spoiler; Front bumper; Side skirts; Exhaust; Hood; Roof; Shifter; Speakers; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+astron,Astron,,18,,Suv,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+astron2,Astron Custom,,21,,Suv,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Shifter; Speakers; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+autarch,Autarch,,15,,Super,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Hood; Left fender; Right fender,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+avarus,Avarus,,17,,Motorcycle,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Left fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+avenger,Avenger,,,,Plane,Front bumper; Right fender; Roof; Livery,,Needs D99 check
+avenger2,Avenger,,,,Plane,Front bumper; Right fender; Roof; Livery,,Needs D99 check
+avenger3,Avenger,,,,Plane,Front bumper; Frame; Right fender; Roof; Trim B; Tank; Livery,,Needs D99 check
+avenger4,Avenger,,,,Plane,Front bumper; Frame; Right fender; Roof; Trim B; Tank; Livery,,Needs D99 check
+avisa,Avisa,,,,Boat,,,Needs D99 check
+bagger,Bagger,,12,,Motorcycle,Front bumper; Exhaust; Frame; Left fender; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+baletrailer,Baletrailer,,,,Utility,,,Needs D99 check
+baller,Baller,,11,,Suv,Front bumper; Rear bumper; Side skirts; Exhaust,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+baller2,Baller,,7,,Suv,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+baller3,Baller LE,,7,,Suv,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+baller4,Baller LE LWB,,7,,Suv,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+baller5,Baller LE (Armored),,7,,Suv,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+baller6,Baller LE LWB (Armored),,7,,Suv,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+baller7,Baller ST,,19,,Suv,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+baller8,Baller ST-D,,20,,Suv,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Trim B; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+banshee,Banshee,,14,,Sport,Spoiler; Front bumper; Exhaust; Hood; Shifter; Speakers; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+banshee2,Banshee 900R,,22,,Super,Spoiler; Front bumper; Side skirts; Exhaust; Grille; Hood; Left fender; Ornaments; Dashboard; Door speakers; Seats; Steering wheel; Engine block; Struts; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+banshee3,Banshee GTS,,21,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Shifter; Speakers; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+barracks,Barracks,,,,Military,,,Needs D99 check
+barracks2,Barracks Semi,,,,Military,,,Needs D99 check
+barracks3,Barracks,,,,Military,,,Needs D99 check
+barrage,Barrage,,18,,Military,Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Vanity plates; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+bati,Bati 801,,7,,Motorcycle,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+bati2,Bati 801RR,,8,,Motorcycle,Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+benson,Benson,,,,Commercial,,,Needs D99 check
+benson2,Benson (Cluckin' Bell),,,,Commercial,,,Needs D99 check
+besra,Besra,,,,Plane,,,Needs D99 check
+bestiagts,Bestia GTS,,12,,Sport,Spoiler; Front bumper; Side skirts; Exhaust; Hood,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+bf400,BF400,,8,,Motorcycle,Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+bfinjection,Injection,,7,,Off Road,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+biff,Biff,,,,Commercial,,,Needs D99 check
+bifta,Bifta,,12,,Off Road,Spoiler; Side skirts; Exhaust; Frame; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+bison,Bison,,7,,Van,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+bison2,Bison,,7,,Van,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+bison3,Bison,,7,,Van,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+bjxl,BeeJay XL,,10,,Suv,Front bumper; Side skirts; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+blade,Blade,,14,,Muscle,Spoiler; Front bumper; Rear bumper; Exhaust; Frame; Grille; Hood,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+blazer,Blazer,,7,,Off Road,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+blazer2,Blazer Lifeguard,,7,,Off Road,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+blazer3,Hot Rod Blazer,,7,,Off Road,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+blazer4,Street Blazer,,17,,Off Road,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Left fender; Right fender; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+blazer5,Blazer Aqua,,,,Off Road,,,Needs D99 check
+blimp,Atomic Blimp,,,,Plane,,,Needs D99 check
+blimp2,Xero Blimp,,,,Plane,,,Needs D99 check
+blimp3,Blimp,,,,Plane,Front bumper; Livery,,Needs D99 check
+blista,Blista,,12,,Compact,Front bumper; Rear bumper; Side skirts; Exhaust; Hood,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+blista2,Blista Compact,,13,,Sport,Spoiler; Side skirts; Exhaust; Frame; Hood; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+blista3,Go Go Monkey Blista,,13,,Sport,Spoiler; Side skirts; Exhaust; Frame; Hood; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+bmx,BMX,,,,Cycle,,,Needs D99 check
+boattrailer,Boat Trailer,,,,Utility,,,Needs D99 check
+boattrailer2,Boat Trailer,,,,Utility,,,Needs D99 check
+boattrailer3,Boat Trailer,,,,Utility,,,Needs D99 check
+bobcatxl,Bobcat XL,,7,,Van,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+bodhi2,Bodhi,,14,,Off Road,Front bumper; Rear bumper; Frame; Grille; Hood; Left fender; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+bombushka,RM-10 Bombushka,,,,Plane,Front bumper; Exhaust; Frame; Right fender; Livery,,Needs D99 check
+boor,Boor,,15,,Off Road,Spoiler; Front bumper; Rear bumper; Exhaust; Hood; Left fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+boxville,Boxville,,,,Van,,,Needs D99 check
+boxville2,Boxville,,,,Van,,,Needs D99 check
+boxville3,Boxville,,,,Van,,,Needs D99 check
+boxville4,Boxville,,,,Van,,,Needs D99 check
+boxville5,Armored Boxville,,7,,Van,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+boxville6,Boxville (LSDS),,,,Van,,,Needs D99 check
+brawler,Brawler,,11,,Off Road,Front bumper; Rear bumper; Frame; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+brickade,Brickade,,7,,Service,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+brickade2,Brickade 6x6,,11,,Service,Frame; Right fender; Arch cover; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+brigham,Brigham,,19,,Muscle,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+brioso,Brioso R/A,,15,,Compact,Spoiler; Front bumper; Rear bumper; Hood; Roof; Shifter; Speakers; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+brioso2,Brioso 300,,18,,Compact,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+brioso3,Brioso 300 Widebody,,27,,Compact,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Trim A; Dashboard; Door speakers; Seats; Steering wheel; Trunk; Engine block; Arch cover; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+broadway,Broadway,,17,,Muscle,Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+bruiser,Apocalypse Bruiser,,21,,Off Road,Spoiler; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Plaques; Air filter; Struts; Arch cover; Aerials; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+bruiser2,Future Shock Bruiser,,21,,Off Road,Spoiler; Front bumper; Rear bumper; Exhaust; Frame; Grille; Hood; Right fender; Roof; Air filter; Struts; Arch cover; Aerials; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+bruiser3,Nightmare Bruiser,,21,,Off Road,Spoiler; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Plaques; Air filter; Struts; Arch cover; Aerials; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+brutus,Apocalypse Brutus,,23,,Off Road,Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Plaques; Air filter; Struts; Arch cover; Trim B; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+brutus2,Future Shock Brutus,,21,,Off Road,Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Air filter; Struts; Arch cover; Trim B; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+brutus3,Nightmare Brutus,,23,,Off Road,Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Plaques; Air filter; Struts; Arch cover; Trim B; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+btype,Roosevelt,,7,,Sport Classic,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+btype2,Fränken Stange,,10,,Sport Classic,Hood; Ornaments; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+btype3,Roosevelt Valor,,21,,Sport Classic,Spoiler; Front bumper; Rear bumper; Side skirts; Frame; Grille; Hood; Left fender; Right fender; Roof; Arch cover; Aerials; Trim B; Windows,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+buccaneer,Buccaneer,,12,,Muscle,Front bumper; Rear bumper; Grille; Hood; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+buccaneer2,Buccaneer Custom,,28,,Muscle,Front bumper; Rear bumper; Exhaust; Grille; Hood; Left fender; Plate holder; Vanity plates; Trim A; Ornaments; Dials; Steering wheel; Shifter; Plaques; Speakers; Trunk; Hydraulics; Engine block; Air filter; Tank; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+buffalo,Buffalo,,12,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+buffalo2,Buffalo S,,16,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+buffalo3,Sprunk Buffalo,,16,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+buffalo4,Buffalo STX,,21,,Muscle,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Ornaments; Trim B; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+buffalo5,Buffalo EVX,,23,,Muscle,Spoiler; Front bumper; Rear bumper; Side skirts; Frame; Grille; Hood; Left fender; Right fender; Roof; Ornaments; Shifter; Speakers; Trim B; Doors; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+bulldozer,Dozer,,,,Industrial,,,Needs D99 check
+bullet,Bullet,,7,,Super,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+burrito,Burrito,,7,,Van,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+burrito2,Bugstars Burrito,,7,,Van,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+burrito3,Burrito,,7,,Van,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+burrito4,Burrito,,7,,Van,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+burrito5,Burrito,,7,,Van,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+bus,Bus,,,,Service,,,Needs D99 check
+buzzard,Buzzard Attack Chopper,,,,Helicopter,,,Needs D99 check
+buzzard2,Buzzard,,,,Helicopter,,,Needs D99 check
+cablecar,Cable Car,,,,Rail,,,Needs D99 check
+caddy,Caddy,,,,Utility,,,Needs D99 check
+caddy2,Caddy,,,,Utility,,,Needs D99 check
+caddy3,Caddy,,,,Utility,,,Needs D99 check
+calico,Calico GTF,,31,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Roof; Plate holder; Dashboard; Door speakers; Seats; Steering wheel; Engine block; Air filter; Struts; Arch cover; Aerials; Trim B; Tank; Doors; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+camper,Camper,,,,Van,,,Needs D99 check
+caracara,Caracara,,8,,Off Road,Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+caracara2,Caracara 4x4,,16,,Off Road,Spoiler; Front bumper; Rear bumper; Exhaust; Grille; Hood; Left fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+carbonizzare,Carbonizzare,,10,,Sport,Spoiler; Exhaust; Hood,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+carbonrs,Carbon RS,,7,,Motorcycle,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+cargobob,Cargobob,,,,Helicopter,,,Needs D99 check
+cargobob2,Cargobob,,,,Helicopter,,,Needs D99 check
+cargobob3,Cargobob,,,,Helicopter,,,Needs D99 check
+cargobob4,Cargobob,,,,Helicopter,,,Needs D99 check
+cargobob5,DH-7 Iron Mule,,,,Helicopter,Front bumper; Livery,,Needs D99 check
+cargoplane,Cargo Plane,,,,Plane,,,Needs D99 check
+cargoplane2,Cargo Plane,,,,Plane,,,Needs D99 check
+casco,Casco,,7,,Sport Classic,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+castigator,Castigator,,19,,Suv,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+cavalcade,Cavalcade,,12,,Suv,Front bumper; Side skirts; Exhaust; Frame; Grille,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+cavalcade2,Cavalcade,,7,,Suv,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+cavalcade3,Cavalcade XL,,19,,Suv,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+cerberus,Apocalypse Cerberus,,20,,Commercial,Rear bumper; Exhaust; Frame; Grille; Hood; Right fender; Roof; Plaques; Air filter; Struts; Arch cover; Aerials; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+cerberus2,Future Shock Cerberus,,20,,Commercial,Rear bumper; Exhaust; Frame; Grille; Hood; Right fender; Roof; Plaques; Air filter; Struts; Arch cover; Aerials; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+cerberus3,Nightmare Cerberus,,20,,Commercial,Rear bumper; Exhaust; Frame; Grille; Hood; Right fender; Roof; Plaques; Air filter; Struts; Arch cover; Aerials; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+champion,Champion,,19,,Super,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Right fender; Roof; Trim B; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+chavosv6,Chavos V6,,19,,Sedan,Spoiler; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Tank; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+cheburek,Cheburek,,16,,Sport Classic,Spoiler; Front bumper; Rear bumper; Side skirts; Grille; Hood; Left fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+cheetah,Cheetah,,9,,Super,Spoiler; Exhaust,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+cheetah2,Cheetah Classic,,16,,Sport Classic,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Hood; Left fender; Right fender; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+cheetah3,LSCM Cheetah Classic,,8,,Sport Classic,Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+chernobog,Chernobog,,8,,Military,Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+chimera,Chimera,,16,,Motorcycle,Spoiler; Front bumper; Side skirts; Exhaust; Frame; Hood; Left fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+chino,Chino,,13,,Muscle,Front bumper; Rear bumper; Exhaust; Frame; Hood; Right fender,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+chino2,Chino Custom,,26,,Muscle,Front bumper; Rear bumper; Exhaust; Hood; Right fender; Plate holder; Vanity plates; Trim A; Ornaments; Dials; Steering wheel; Shifter; Plaques; Trunk; Hydraulics; Engine block; Air filter; Tank; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+cinquemila,Cinquemila,,19,,Sedan,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+cliffhanger,Cliffhanger,,8,,Motorcycle,Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+clique,Clique,,16,,Muscle,Spoiler; Front bumper; Rear bumper; Frame; Grille; Hood; Left fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+clique2,Clique Wagon,,17,,Muscle,Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+club,Club,,19,,Compact,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+coach,Dashound,,,,Service,,,Needs D99 check
+cog55,Cognoscenti 55,,7,,Sedan,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+cog552,Cognoscenti 55 (Armored),,7,,Sedan,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+cogcabrio,Cognoscenti Cabrio,,7,,Coupe,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+cognoscenti,Cognoscenti,,7,,Sedan,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+cognoscenti2,Cognoscenti (Armored),,7,,Sedan,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+comet2,Comet,,12,,Sport,Spoiler; Front bumper; Exhaust; Frame; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+comet3,Comet Retro Custom,,24,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Hood; Left fender; Trim A; Dashboard; Dials; Door speakers; Seats; Steering wheel; Struts; Aerials; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+comet4,Comet Safari,,18,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+comet5,Comet SR,,16,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Hood; Left fender; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+comet6,Comet S2,,29,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Hood; Left fender; Right fender; Roof; Plate holder; Vanity plates; Trim A; Dashboard; Door speakers; Seats; Steering wheel; Arch cover; Aerials; Trim B; Windows; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+comet7,Comet S2 Cabrio,,16,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Hood; Left fender; Vanity plates; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+conada,Conada,,,,Helicopter,Livery,,Needs D99 check
+conada2,Weaponized Conada,,,,Helicopter,Livery,,Needs D99 check
+contender,Contender,,7,,Suv,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+coquette,Coquette,,16,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Hood; Left fender; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+coquette2,Coquette Classic,,13,,Sport Classic,Front bumper; Rear bumper; Exhaust; Frame; Hood; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+coquette3,Coquette BlackFin,,12,,Muscle,Spoiler; Front bumper; Exhaust; Frame; Hood,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+coquette4,Coquette D10,,17,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+coquette5,Coquette D1,,18,,Sport Classic,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+coquette6,Coquette D5,,16,,Sport,Spoiler; Rear bumper; Side skirts; Exhaust; Grille; Hood; Left fender; Tank; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+corsita,Corsita,,19,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+coureur,La Coureuse,,21,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Frame; Grille; Hood; Left fender; Right fender; Roof; Shifter; Speakers; Trim B; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+cruiser,Cruiser,,,,Cycle,,,Needs D99 check
+crusader,Crusader,,,,Military,,,Needs D99 check
+cuban800,Cuban 800,,,,Plane,Right fender,,Needs D99 check
+cutter,Cutter,,,,Industrial,,,Needs D99 check
+cyclone,Cyclone,,11,,Super,Spoiler; Front bumper; Side skirts; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+cyclone2,Cyclone II,,19,,Super,Spoiler; Front bumper; Rear bumper; Side skirts; Frame; Grille; Left fender; Right fender; Roof; Shifter; Speakers; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+cypher,Cypher,,33,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Vanity plates; Trim A; Ornaments; Dashboard; Dials; Door speakers; Seats; Steering wheel; Engine block; Struts; Arch cover; Aerials; Trim B; Tank; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+daemon,Daemon,,13,,Motorcycle,Spoiler; Front bumper; Side skirts; Exhaust; Frame; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+daemon2,Daemon Custom,,19,,Motorcycle,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+deathbike,Apocalypse Deathbike,,13,,Motorcycle,Frame; Air filter; Struts; Aerials; Trim B; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+deathbike2,Future Shock Deathbike,,13,,Motorcycle,Frame; Air filter; Struts; Aerials; Trim B; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+deathbike3,Nightmare Deathbike,,13,,Motorcycle,Frame; Air filter; Struts; Aerials; Trim B; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+defiler,Defiler,,15,,Motorcycle,Spoiler; Front bumper; Rear bumper; Exhaust; Frame; Hood; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+deity,Deity,,20,,Sedan,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Trim B; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+deluxo,Deluxo,,13,,Sport Classic,Spoiler; Front bumper; Side skirts; Exhaust; Grille; Hood,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+deveste,Deveste Eight,,15,,Super,Spoiler; Front bumper; Rear bumper; Exhaust; Frame; Shifter; Speakers; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+deviant,Deviant,,15,,Muscle,Spoiler; Front bumper; Rear bumper; Exhaust; Grille; Hood; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+diablous,Diabolus,,7,,Motorcycle,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+diablous2,Diabolus Custom,,17,,Motorcycle,Spoiler; Front bumper; Rear bumper; Exhaust; Right fender; Seats; Engine block; Air filter; Tank; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+dilettante,Dilettante,,7,,Compact,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+dilettante2,Dilettante,,7,,Compact,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+dinghy,Dinghy,,,,Boat,,,Needs D99 check
+dinghy2,Dinghy,,,,Boat,,,Needs D99 check
+dinghy3,Dinghy,,,,Boat,,,Needs D99 check
+dinghy4,Dinghy,,,,Boat,,,Needs D99 check
+dinghy5,Weaponized Dinghy,,,,Boat,,,Needs D99 check
+dloader,Duneloader,,7,,Off Road,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+docktrailer,docktrailer,,,,Utility,,,Needs D99 check
+docktug,Docktug,,,,Utility,,,Needs D99 check
+dodo,Dodo,,,,Plane,,,Needs D99 check
+dominator,Dominator,,16,,Muscle,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+dominator10,Dominator FX,,19,,Muscle,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+dominator2,Pisswasser Dominator,,16,,Muscle,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+dominator3,Dominator GTX,,18,,Muscle,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+dominator4,Apocalypse Dominator,,21,,Muscle,Spoiler; Front bumper; Side skirts; Exhaust; Frame; Grille; Hood; Right fender; Plaques; Air filter; Struts; Arch cover; Aerials; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+dominator5,Future Shock Dominator,,18,,Muscle,Front bumper; Side skirts; Exhaust; Frame; Grille; Right fender; Air filter; Struts; Arch cover; Aerials; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+dominator6,Nightmare Dominator,,21,,Muscle,Spoiler; Front bumper; Side skirts; Exhaust; Frame; Grille; Hood; Right fender; Plaques; Air filter; Struts; Arch cover; Aerials; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+dominator7,Dominator ASP,,34,,Muscle,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Trim A; Dashboard; Dials; Door speakers; Seats; Steering wheel; Engine block; Air filter; Struts; Arch cover; Aerials; Trim B; Tank; Windows; Doors; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+dominator8,Dominator GTT,,28,,Muscle,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Roof; Vanity plates; Trim A; Seats; Steering wheel; Engine block; Air filter; Struts; Arch cover; Aerials; Tank; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+dominator9,Dominator GT,,19,,Muscle,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+dorado,Dorado,,19,,Suv,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+double,Double-T,,9,,Motorcycle,Exhaust; Frame,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+drafter,8F Drafter,,19,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+draugur,Draugur,,18,,Off Road,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+driftchavosv6,Chavos V6,,19,,Sedan,Spoiler; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Tank; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+driftcheburek,Cheburek,,16,,Sport Classic,Spoiler; Front bumper; Rear bumper; Side skirts; Grille; Hood; Left fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+driftcypher,Cypher,,33,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Vanity plates; Trim A; Ornaments; Dashboard; Dials; Door speakers; Seats; Steering wheel; Engine block; Struts; Arch cover; Aerials; Trim B; Tank; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+driftdominator10,Dominator FX,,19,,Muscle,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+driftdominator9,Dominator GT,,19,,Muscle,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+drifteuros,Euros,,30,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Hood; Left fender; Roof; Vanity plates; Trim A; Dashboard; Door speakers; Seats; Steering wheel; Engine block; Air filter; Struts; Arch cover; Aerials; Trim B; Doors; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+driftfr36,FR36,,20,,Coupe,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Ornaments; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+driftfuto,Futo GTX,,33,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Plate holder; Vanity plates; Trim A; Dashboard; Seats; Steering wheel; Engine block; Air filter; Struts; Arch cover; Trim B; Tank; Windows; Doors; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+driftfuto2,Futo,,17,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+driftgauntlet4,Gauntlet Hellfire,,19,,Muscle,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+drifthardy,Hardy,,20,,Sedan,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Arch cover; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+driftjester,Jester RR,,33,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Vanity plates; Trim A; Ornaments; Dashboard; Dials; Door speakers; Seats; Steering wheel; Engine block; Air filter; Struts; Arch cover; Trim B; Tank; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+driftjester3,Jester Classic,,18,,Sport Classic,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+driftkeitora,Keitora,,18,,Utility,Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+driftl352,Drift Walton L35,,19,,Off Road,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+driftnebula,Nebula Turbo,,19,,Sport Classic,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+driftremus,Remus,,34,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Vanity plates; Trim A; Dashboard; Dials; Door speakers; Seats; Steering wheel; Trunk; Engine block; Air filter; Struts; Arch cover; Trim B; Tank; Doors; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+driftrt3000,RT3000,,29,,Sport,Spoiler; Front bumper; Rear bumper; Exhaust; Grille; Hood; Left fender; Right fender; Roof; Vanity plates; Trim A; Dashboard; Door speakers; Seats; Steering wheel; Engine block; Air filter; Struts; Arch cover; Windows; Doors; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+driftsentinel,Sentinel Classic Widebody,,32,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Roof; Trim A; Dashboard; Door speakers; Seats; Steering wheel; Engine block; Air filter; Struts; Arch cover; Aerials; Trim B; Tank; Windows; Doors; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+driftsentinel2,Sentinel XS,,18,,Coupe,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+drifttampa,Drift Tampa,,8,,Sport,Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+driftvorschlag,Vorschlaghammer,,20,,Sedan,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Trim A; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+driftyosemite,Drift Yosemite,,18,,Muscle,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+driftzr350,ZR350,,34,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Vanity plates; Trim A; Dashboard; Dials; Door speakers; Seats; Steering wheel; Engine block; Air filter; Struts; Arch cover; Aerials; Trim B; Windows; Doors; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+dubsta,Dubsta,,16,,Suv,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Grille; Hood; Left fender; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+dubsta2,Dubsta,,12,,Suv,Front bumper; Exhaust; Hood; Left fender; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+dubsta3,Dubsta 6x6,,12,,Off Road,Front bumper; Rear bumper; Grille; Hood; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+dukes,Dukes,,14,,Muscle,Spoiler; Front bumper; Rear bumper; Exhaust; Frame; Hood; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+dukes2,Duke O'Death,,7,,Muscle,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+dukes3,Beater Dukes,,19,,Muscle,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+dump,Dump,,,,Industrial,,,Needs D99 check
+dune,Dune Buggy,,7,,Off Road,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+dune2,Space Docker,,,,Off Road,,,Needs D99 check
+dune3,Dune FAV,,11,,Off Road,Side skirts; Frame; Right fender; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+dune4,Ramp Buggy,,7,,Off Road,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+dune5,Ramp Buggy,,7,,Off Road,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+duster,Duster,,,,Plane,,,Needs D99 check
+duster2,Duster 300-H,,,,Plane,Front bumper; Livery,,Needs D99 check
+dynasty,Dynasty,,18,,Sport Classic,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Grille; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+elegy,Elegy Retro Custom,,34,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Roof; Plate holder; Vanity plates; Trim A; Dashboard; Dials; Door speakers; Seats; Steering wheel; Engine block; Air filter; Struts; Arch cover; Aerials; Trim B; Tank; Windows; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+elegy2,Elegy RH8,,16,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+ellie,Ellie,,11,,Muscle,Front bumper; Exhaust; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+emerus,Emerus,,14,,Super,Spoiler; Side skirts; Exhaust; Grille; Left fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+emperor,Emperor,,7,,Sedan,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+emperor2,Emperor,,7,,Sedan,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+emperor3,Emperor,,7,,Sedan,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+enduro,Enduro,,8,,Motorcycle,Exhaust,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+entity2,Entity XXR,,12,,Super,Spoiler; Front bumper; Rear bumper; Exhaust; Hood,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+entity3,Entity MT,,20,,Super,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Grille; Hood; Left fender; Right fender; Roof; Shifter; Speakers; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+entityxf,Entity XF,,13,,Super,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+envisage,Envisage,,20,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Frame; Grille; Hood; Left fender; Right fender; Roof; Arch cover; Trim B; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+esskey,Esskey,,14,,Motorcycle,Spoiler; Front bumper; Rear bumper; Exhaust; Hood; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+eudora,Eudora,,19,,Muscle,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+euros,Euros,,30,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Hood; Left fender; Roof; Vanity plates; Trim A; Dashboard; Door speakers; Seats; Steering wheel; Engine block; Air filter; Struts; Arch cover; Aerials; Trim B; Doors; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+eurosx32,Euros X32,,21,,Coupe,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Right fender; Roof; Shifter; Speakers; Tank; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+everon,Everon,,16,,Off Road,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Hood; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+everon2,Hotring Everon,,8,,Sport,Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+everon3,Everon RS,,15,,Suv,Spoiler; Front bumper; Exhaust; Grille; Hood; Left fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+exemplar,Exemplar,,7,,Coupe,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+f620,F620,,7,,Coupe,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+faction,Faction,,7,,Muscle,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+faction2,Faction Custom 1,,23,,Muscle,Exhaust; Hood; Plate holder; Vanity plates; Trim A; Ornaments; Dials; Steering wheel; Shifter; Plaques; Speakers; Trunk; Hydraulics; Engine block; Air filter; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+faction3,Faction Custom Donk,,22,,Muscle,Exhaust; Hood; Plate holder; Vanity plates; Trim A; Ornaments; Dials; Steering wheel; Shifter; Plaques; Speakers; Trunk; Engine block; Air filter; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+fagaloa,Fagaloa,,18,,Sport Classic,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+faggio,Faggio Sport,,7,,Motorcycle,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+faggio2,Faggio,,7,,Motorcycle,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+faggio3,Faggio Mod,,18,,Motorcycle,Spoiler; Front bumper; Rear bumper; Side skirts; Frame; Grille; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+fbi,FIB,,7,,Emergency,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+fbi2,FIB,,7,,Emergency,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+fcr,FCR 1000,,10,,Motorcycle,Front bumper; Rear bumper; Exhaust,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+fcr2,FCR 1000 Custom,,18,,Motorcycle,Spoiler; Front bumper; Rear bumper; Exhaust; Left fender; Right fender; Seats; Engine block; Air filter; Tank; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+felon,Felon,,13,,Coupe,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Hood,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+felon2,Felon GT,,7,,Coupe,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+feltzer2,Feltzer,,12,,Sport,Spoiler; Front bumper; Rear bumper; Left fender; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+feltzer3,Feltzer Classic,,17,,Sport Classic,Spoiler; Rear bumper; Exhaust; Frame; Grille; Hood; Roof; Shifter; Speakers; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+firebolt,Firebolt ASP,,20,,Off Road,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Roof; Shifter; Speakers; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+firetruk,Fire Truck,,,,Emergency,,,Needs D99 check
+fixter,Fixter,,,,Cycle,,,Needs D99 check
+flashgt,Flash GT,,15,,Sport,Spoiler; Front bumper; Side skirts; Exhaust; Frame; Hood; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+flatbed,Flatbed,,,,Industrial,,,Needs D99 check
+flatbed2,Custom Flatbed,,,,Industrial,,,Needs D99 check
+fmj,FMJ,,10,,Super,Spoiler; Front bumper; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+fmj2,FMJ MK V,,19,,Super,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Left fender; Roof; Shifter; Speakers; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+forklift,Forklift,,,,Utility,,,Needs D99 check
+formula,PR4,,13,,Open Wheel,Spoiler; Front bumper; Side skirts; Exhaust; Grille; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+formula2,R88,,12,,Open Wheel,Spoiler; Front bumper; Side skirts; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+fq2,FQ 2,,7,,Suv,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+fr36,FR36,,20,,Coupe,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Ornaments; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+freecrawler,Freecrawler,,17,,Off Road,Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+freight,Freight Train,,,,Rail,,,Needs D99 check
+freight2,Freight Train,,,,Rail,,,Needs D99 check
+freightcar,Freight Train,,,,Rail,,,Needs D99 check
+freightcar2,Freight Train,,,,Rail,,,Needs D99 check
+freightcar3,Freight Train,,,,Rail,,,Needs D99 check
+freightcont1,Freight Train,,,,Rail,,,Needs D99 check
+freightcont2,Freight Train,,,,Rail,,,Needs D99 check
+freightgrain,Freight Train,,,,Rail,,,Needs D99 check
+freighttrailer,freighttrailer,,,,Utility,,,Needs D99 check
+frogger,Frogger,,,,Helicopter,,,Needs D99 check
+frogger2,Frogger,,,,Helicopter,,,Needs D99 check
+fugitive,Fugitive,,7,,Sedan,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+furia,Furia,,17,,Super,Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+furoregt,Furore GT,,7,,Sport,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+fusilade,Fusilade,,12,,Sport,Spoiler; Front bumper; Side skirts; Exhaust; Hood,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+futo,Futo,,17,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+futo2,Futo GTX,,33,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Plate holder; Vanity plates; Trim A; Dashboard; Seats; Steering wheel; Engine block; Air filter; Struts; Arch cover; Trim B; Tank; Windows; Doors; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+gargoyle,Gargoyle,,8,,Motorcycle,Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+gauntlet,Gauntlet,,7,,Muscle,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+gauntlet2,Redwood Gauntlet,,7,,Muscle,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+gauntlet3,Gauntlet Classic,,19,,Muscle,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+gauntlet4,Gauntlet Hellfire,,19,,Muscle,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+gauntlet5,Gauntlet Classic Custom,,33,,Muscle,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Vanity plates; Trim A; Ornaments; Dashboard; Dials; Door speakers; Seats; Steering wheel; Plaques; Engine block; Arch cover; Aerials; Trim B; Tank; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+gauntlet6,Hotring Hellfire,,14,,Sport,Spoiler; Front bumper; Exhaust; Frame; Left fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+gb200,GB200,,18,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+gburrito,Gang Burrito,,7,,Van,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+gburrito2,Gang Burrito,,14,,Van,Spoiler; Front bumper; Rear bumper; Exhaust; Grille; Hood; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+glendale,Glendale,,13,,Sedan,Spoiler; Front bumper; Side skirts; Exhaust; Hood; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+glendale2,Glendale Custom,,25,,Sedan,Spoiler; Exhaust; Hood; Roof; Plate holder; Vanity plates; Trim A; Ornaments; Dials; Steering wheel; Shifter; Plaques; Speakers; Trunk; Hydraulics; Engine block; Tank; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+gp1,GP1,,18,,Super,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+graintrailer,Graintrailer,,,,Utility,,,Needs D99 check
+granger,Granger,,7,,Suv,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+granger2,Granger 3600LX,,21,,Suv,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Ornaments; Trim B; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+greenwood,Greenwood,,21,,Muscle,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Left fender; Right fender; Roof; Air filter; Arch cover; Trim B; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+gresley,Gresley,,12,,Suv,Front bumper; Rear bumper; Side skirts; Exhaust; Hood,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+growler,Growler,,31,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Plate holder; Vanity plates; Trim A; Dashboard; Dials; Door speakers; Seats; Steering wheel; Struts; Aerials; Windows; Doors; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+gt500,GT500,,11,,Sport Classic,Front bumper; Exhaust; Hood; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+gt750,GT750,,14,,Sport Classic,Spoiler; Front bumper; Exhaust; Hood; Left fender; Right fender; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+guardian,Guardian,,8,,Industrial,Exhaust,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+habanero,Habanero,,7,,Suv,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+hakuchou,Hakuchou,,7,,Motorcycle,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+hakuchou2,Hakuchou Drag,,14,,Motorcycle,Front bumper; Exhaust; Frame; Roof; Shifter; Speakers; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+halftrack,Half-track,,10,,Military,Frame; Right fender; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+handler,Dock Handler,,,,Industrial,,,Needs D99 check
+hardy,Hardy,,20,,Sedan,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Arch cover; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+hauler,Hauler,,,,Commercial,,,Needs D99 check
+hauler2,Hauler Custom,,7,,Commercial,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+havok,Havok,,,,Helicopter,Front bumper; Livery,,Needs D99 check
+hellion,Hellion,,17,,Off Road,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Left fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+hermes,Hermes,,13,,Muscle,Front bumper; Rear bumper; Side skirts; Exhaust; Left fender; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+hexer,Hexer,,7,,Motorcycle,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+hotknife,Hotknife,,9,,Muscle,Frame; Hood,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+hotring,Hotring Sabre,,8,,Sport,Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+howard,Howard NX-25,,,,Plane,Front bumper; Livery,,Needs D99 check
+hunter,FH-1 Hunter,,,,Helicopter,Front bumper; Right fender; Roof; Livery,,Needs D99 check
+huntley,Huntley S,,10,,Suv,Exhaust; Hood; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+hustler,Hustler,,15,,Muscle,Front bumper; Rear bumper; Side skirts; Exhaust; Grille; Hood; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+hydra,Hydra,,,,Plane,,,Needs D99 check
+ignus,Ignus,,15,,Super,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Hood; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+ignus2,Weaponized Ignus,,17,,Super,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Grille; Hood; Shifter; Speakers; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+imorgon,Imorgon,,19,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+impaler,Impaler,,14,,Muscle,Spoiler; Front bumper; Rear bumper; Exhaust; Grille; Hood; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+impaler2,Apocalypse Impaler,,24,,Muscle,Spoiler; Front bumper; Rear bumper; Exhaust; Frame; Hood; Left fender; Right fender; Roof; Ornaments; Plaques; Speakers; Air filter; Struts; Arch cover; Aerials; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+impaler3,Future Shock Impaler,,19,,Muscle,Spoiler; Front bumper; Rear bumper; Frame; Hood; Right fender; Roof; Air filter; Struts; Arch cover; Aerials; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+impaler4,Nightmare Impaler,,24,,Muscle,Spoiler; Front bumper; Rear bumper; Exhaust; Frame; Hood; Left fender; Right fender; Roof; Ornaments; Plaques; Speakers; Air filter; Struts; Arch cover; Aerials; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+impaler5,Impaler SZ,,18,,Muscle,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+impaler6,Impaler LX,,19,,Muscle,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+imperator,Apocalypse Imperator,,20,,Muscle,Exhaust; Frame; Grille; Hood; Right fender; Ornaments; Plaques; Air filter; Struts; Arch cover; Aerials; Trim B; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+imperator2,Future Shock Imperator,,18,,Muscle,Exhaust; Frame; Hood; Right fender; Ornaments; Air filter; Struts; Arch cover; Aerials; Trim B; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+imperator3,Nightmare Imperator,,20,,Muscle,Exhaust; Frame; Grille; Hood; Right fender; Ornaments; Plaques; Air filter; Struts; Arch cover; Aerials; Trim B; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+inductor,Inductor,,,,Cycle,,,Needs D99 check
+inductor2,Junk Energy Inductor,,,,Cycle,,,Needs D99 check
+infernus,Infernus,,9,,Super,Spoiler; Exhaust,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+infernus2,Infernus Classic,,14,,Sport Classic,Spoiler; Side skirts; Exhaust; Frame; Grille; Left fender; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+ingot,Ingot,,7,,Sedan,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+innovation,Innovation,,7,,Motorcycle,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+insurgent,Insurgent Pick-Up,,7,,Off Road,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+insurgent2,Insurgent,,7,,Off Road,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+insurgent3,Insurgent Pick-Up Custom,,10,,Off Road,Frame; Right fender; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+intruder,Intruder,,12,,Sedan,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+issi2,Issi,,12,,Compact,Front bumper; Rear bumper; Side skirts; Exhaust; Hood,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+issi3,Issi Classic,,19,,Compact,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+issi4,Apocalypse Issi,,24,,Compact,Spoiler; Front bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Vanity plates; Ornaments; Plaques; Air filter; Struts; Arch cover; Aerials; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+issi5,Future Shock Issi,,24,,Compact,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Ornaments; Dashboard; Air filter; Struts; Arch cover; Aerials; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+issi6,Nightmare Issi,,24,,Compact,Spoiler; Front bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Vanity plates; Ornaments; Plaques; Air filter; Struts; Arch cover; Aerials; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+issi7,Issi Sport,,18,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Grille; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+issi8,Issi Rally,,21,,Suv,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Shifter; Speakers; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+itali2,Itali Classic,,19,,Sport Classic,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+italigtb,Itali GTB,,15,,Super,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Hood; Left fender; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+italigtb2,Itali GTB Custom,,24,,Super,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Hood; Left fender; Right fender; Roof; Dashboard; Dials; Door speakers; Seats; Steering wheel; Aerials; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+italigto,Itali GTO,,18,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+italirsx,Itali RSX,,18,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+iwagen,I-Wagen,,12,,Suv,Spoiler; Front bumper; Rear bumper; Hood; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+jackal,Jackal,,13,,Coupe,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Hood,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+jb700,JB 700,,7,,Sport Classic,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+jb7002,JB 700W,,8,,Sport Classic,Right fender,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+jester,Jester,,14,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+jester2,Jester (Racecar),,14,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+jester3,Jester Classic,,18,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+jester4,Jester RR,,33,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Vanity plates; Trim A; Ornaments; Dashboard; Dials; Door speakers; Seats; Steering wheel; Engine block; Air filter; Struts; Arch cover; Trim B; Tank; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+jester5,Jester RR Widebody,,8,,Sport,Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+jet,Jet,,,,Plane,,,Needs D99 check
+jetmax,Jetmax,,,,Boat,,,Needs D99 check
+journey,Journey,,,,Van,,,Needs D99 check
+journey2,Journey II,,8,,Van,Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+jubilee,Jubilee,,17,,Suv,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Hood; Right fender; Trim B; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+jugular,Jugular,,17,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Grille; Hood; Left fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+kalahari,Kalahari,,12,,Off Road,Front bumper; Rear bumper; Side skirts; Exhaust; Hood,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+kamacho,Kamacho,,17,,Off Road,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+kanjo,Blista Kanjo,,22,,Compact,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Trim A; Arch cover; Windows; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+kanjosj,Kanjo SJ,,30,,Coupe,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Trim A; Dashboard; Door speakers; Seats; Steering wheel; Engine block; Air filter; Struts; Aerials; Trim B; Doors; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+keitora,Keitora,,18,,Utility,Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+khamelion,Khamelion,,11,,Sport,Spoiler; Exhaust; Hood; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+khanjali,TM-02 Khanjali,,10,,Military,Right fender; Vanity plates; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+komoda,Komoda,,17,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+kosatka,Kosatka,,,,Boat,Livery,,Needs D99 check
+krieger,Krieger,,12,,Super,Spoiler; Side skirts; Exhaust; Hood; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+kuruma,Kuruma,,13,,Sport,Spoiler; Front bumper; Side skirts; Exhaust; Frame; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+kuruma2,Kuruma (Armored),,13,,Sport,Spoiler; Front bumper; Side skirts; Exhaust; Frame; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+l35,Walton L35,,19,,Off Road,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+l352,Walton L35 Stock,,19,,Off Road,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+landstalker,Landstalker,,11,,Suv,Front bumper; Side skirts; Exhaust; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+landstalker2,Landstalker XL,,16,,Suv,Front bumper; Rear bumper; Side skirts; Exhaust; Grille; Hood; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+lazer,P-996 LAZER,,,,Plane,,,Needs D99 check
+le7b,RE-7B,,10,,Super,Spoiler; Exhaust; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+lectro,Lectro,,7,,Motorcycle,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+lguard,Lifeguard,,7,,Emergency,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+limo2,Turreted Limo,,7,,Sedan,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+lm87,LM87,,17,,Super,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Grille; Hood; Left fender; Right fender; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+locust,Locust,,14,,Sport,Spoiler; Front bumper; Side skirts; Exhaust; Frame; Hood; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+longfin,Longfin,,,,Boat,,,Needs D99 check
+luiva,Luiva,,18,,Super,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+lurcher,Lurcher,,14,,Muscle,Front bumper; Rear bumper; Exhaust; Grille; Hood; Ornaments; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+luxor,Luxor,,,,Plane,,,Needs D99 check
+luxor2,Luxor Deluxe,,,,Plane,,,Needs D99 check
+lynx,Lynx,,15,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Hood; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+mamba,Mamba,,10,,Sport Classic,Exhaust; Hood; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+mammatus,Mammatus,,,,Plane,,,Needs D99 check
+manana,Manana,,14,,Sport Classic,Front bumper; Rear bumper; Exhaust; Frame; Grille; Hood; Left fender,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+manana2,Manana Custom,,26,,Muscle,Front bumper; Exhaust; Grille; Left fender; Plate holder; Vanity plates; Trim A; Ornaments; Dials; Steering wheel; Shifter; Plaques; Trunk; Hydraulics; Engine block; Air filter; Arch cover; Tank; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+manchez,Manchez,,14,,Motorcycle,Front bumper; Rear bumper; Exhaust; Frame; Hood; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+manchez2,Manchez Scout,,13,,Motorcycle,Spoiler; Front bumper; Exhaust; Frame; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+manchez3,Manchez Scout C,,16,,Motorcycle,Front bumper; Rear bumper; Exhaust; Frame; Grille; Hood; Left fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+marquis,Marquis,,,,Boat,,,Needs D99 check
+marshall,Marshall,,8,,Off Road,Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+massacro,Massacro,,15,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Hood; Left fender,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+massacro2,Massacro (Racecar),,15,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Hood; Left fender,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+maverick,Maverick,,,,Helicopter,,,Needs D99 check
+maverick2,Higgins Helitours Maverick,,,,Helicopter,,,Needs D99 check
+menacer,Menacer,,15,,Off Road,Front bumper; Rear bumper; Side skirts; Exhaust; Grille; Hood; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+mesa,Mesa,,7,,Suv,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+mesa2,Mesa,,,,Suv,,,Needs D99 check
+mesa3,Mesa,,7,,Off Road,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+metrotrain,Freight Train,,,,Rail,,,Needs D99 check
+michelli,Michelli GT,,18,,Sport Classic,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+microlight,Ultralight,,,,Plane,Front bumper; Exhaust; Livery,,Needs D99 check
+miljet,Miljet,,,,Plane,,,Needs D99 check
+minimus,Minimus,,16,,Sedan,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Grille; Hood; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+minitank,Invade and Persuade Tank,,8,,Military,Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+minivan,Minivan,,7,,Van,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+minivan2,Minivan Custom,,26,,Van,Spoiler; Exhaust; Grille; Roof; Plate holder; Vanity plates; Trim A; Ornaments; Dials; Door speakers; Seats; Steering wheel; Shifter; Plaques; Trunk; Hydraulics; Engine block; Air filter; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+mixer,Mixer,,,,Industrial,,,Needs D99 check
+mixer2,Mixer,,,,Industrial,,,Needs D99 check
+mogul,Mogul,,,,Plane,Front bumper; Exhaust; Right fender; Livery,,Needs D99 check
+molotok,V-65 Molotok,,,,Plane,Front bumper; Side skirts; Roof; Livery,,Needs D99 check
+monroe,Monroe,,7,,Sport Classic,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+monster,Monster,,7,,Off Road,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+monster3,Apocalypse Sasquatch,,18,,Off Road,Front bumper; Rear bumper; Exhaust; Frame; Hood; Right fender; Plaques; Air filter; Struts; Arch cover; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+monster4,Future Shock Sasquatch,,17,,Off Road,Front bumper; Rear bumper; Exhaust; Frame; Hood; Right fender; Air filter; Struts; Arch cover; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+monster5,Nightmare Sasquatch,,18,,Off Road,Front bumper; Rear bumper; Exhaust; Frame; Hood; Right fender; Plaques; Air filter; Struts; Arch cover; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+monstrociti,MonstroCiti,,21,,Off Road,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Roof; Shifter; Speakers; Trim B; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+moonbeam,Moonbeam,,7,,Muscle,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+moonbeam2,Moonbeam Custom,,27,,Muscle,Spoiler; Exhaust; Frame; Grille; Roof; Plate holder; Vanity plates; Trim A; Ornaments; Dials; Door speakers; Seats; Steering wheel; Shifter; Plaques; Trunk; Hydraulics; Engine block; Air filter; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+mower,Lawn Mower,,,,Utility,,,Needs D99 check
+mule,Mule,,,,Commercial,,,Needs D99 check
+mule2,Mule,,7,,Commercial,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+mule3,Mule,,,,Commercial,,,Needs D99 check
+mule4,Mule Custom,,10,,Commercial,Frame; Right fender; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+mule5,Mule,,,,Commercial,,,Needs D99 check
+nebula,Nebula Turbo,,8,,Sport Classic,Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+nemesis,Nemesis,,7,,Motorcycle,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+neo,Neo,,18,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+neon,Neon,,13,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Hood; Left fender,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+nero,Nero,,11,,Super,Front bumper; Side skirts; Exhaust; Hood,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+nero2,Nero Custom,,26,,Super,Spoiler; Front bumper; Rear bumper; Exhaust; Frame; Grille; Hood; Left fender; Roof; Vanity plates; Dashboard; Door speakers; Seats; Steering wheel; Engine block; Aerials; Trim B; Windows; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+nightblade,Nightblade,,14,,Motorcycle,Front bumper; Side skirts; Exhaust; Frame; Left fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+nightshade,Nightshade,,14,,Muscle,Spoiler; Front bumper; Rear bumper; Exhaust; Frame; Grille; Hood,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+nightshark,Nightshark,,15,,Off Road,Front bumper; Rear bumper; Exhaust; Frame; Grille; Hood; Left fender; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+nimbus,Nimbus,,,,Plane,,,Needs D99 check
+ninef,9F,,13,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Hood,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+ninef2,9F Cabrio,,14,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Hood,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+niobe,Niobe,,20,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Right fender; Roof; Shifter; Speakers; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+nokota,P-45 Nokota,,,,Plane,Front bumper; Side skirts; Roof; Livery,,Needs D99 check
+novak,Novak,,15,,Suv,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Hood; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+omnis,Omnis,,10,,Sport,Spoiler; Exhaust; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+omnisegt,Omnis e-GT,,19,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Frame; Grille; Hood; Left fender; Right fender; Roof; Trim B; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+openwheel1,BR8,,12,,Open Wheel,Spoiler; Front bumper; Side skirts; Exhaust; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+openwheel2,DR1,,16,,Open Wheel,Spoiler; Front bumper; Side skirts; Exhaust; Frame; Grille; Left fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+oppressor,Oppressor,,14,,Motorcycle,Spoiler; Front bumper; Rear bumper; Frame; Hood; Left fender; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+oppressor2,Oppressor Mk II,,10,,Motorcycle,Frame; Grille; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+oracle,Oracle XS,,7,,Coupe,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+oracle2,Oracle,,8,,Coupe,Exhaust,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+osiris,Osiris,,13,,Super,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Left fender,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+outlaw,Outlaw,,8,,Off Road,Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+packer,Packer,,,,Commercial,,,Needs D99 check
+panthere,Panthere,,19,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+panto,Panto,,16,,Compact,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Left fender; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+paradise,Paradise,,8,,Van,Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+paragon,Paragon R,,18,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+paragon2,Paragon R (Armored),,18,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+paragon3,Paragon S,,20,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Trim B; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+pariah,Pariah,,14,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Hood; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+patriot,Patriot,,13,,Suv,Front bumper; Rear bumper; Exhaust; Hood; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+patriot2,Patriot Stretch,,13,,Suv,Front bumper; Rear bumper; Exhaust; Hood; Right fender; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+patriot3,Patriot Mil-Spec,,21,,Off Road,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Ornaments; Trim B; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+patrolboat,Kurtz 31 Patrol Boat,,,,Boat,,,Needs D99 check
+pbus,Police Prison Bus,,,,Emergency,,,Needs D99 check
+pbus2,Festival Bus,,8,,Service,Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+pcj,PCJ 600,,13,,Motorcycle,Front bumper; Rear bumper; Exhaust; Frame; Grille; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+penetrator,Penetrator,,15,,Super,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Grille; Hood; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+penumbra,Penumbra,,17,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+penumbra2,Penumbra FF,,19,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+peyote,Peyote,,14,,Sport Classic,Front bumper; Rear bumper; Exhaust; Frame; Grille; Hood; Left fender,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+peyote2,Peyote Gasser,,12,,Muscle,Exhaust; Frame; Grille; Hood; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+peyote3,Peyote Custom,,27,,Sport Classic,Exhaust; Frame; Grille; Hood; Right fender; Plate holder; Vanity plates; Trim A; Ornaments; Dials; Steering wheel; Shifter; Plaques; Speakers; Trunk; Hydraulics; Engine block; Aerials; Tank; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+pfister811,811,,13,,Super,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+phantom,Phantom,,,,Commercial,,,Needs D99 check
+phantom2,Phantom Wedge,,7,,Commercial,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+phantom3,Phantom Custom,,7,,Commercial,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+phantom4,Phantom,,,,Commercial,,,Needs D99 check
+phoenix,Phoenix,,14,,Muscle,Spoiler; Front bumper; Side skirts; Exhaust; Grille; Hood; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+picador,Picador,,18,,Muscle,Spoiler; Front bumper; Rear bumper; Side skirts; Frame; Grille; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+pigalle,Pigalle,,11,,Sport Classic,Spoiler; Exhaust; Hood; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+pipistrello,Pipistrello,,17,,Super,Spoiler; Side skirts; Frame; Grille; Hood; Left fender; Right fender; Roof; Tank; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+pizzaboy,Pizza Boy,,7,,Motorcycle,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+polbuffalo,Buffalo Cruiser,,20,,Emergency,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Roof; Arch cover; Aerials; Trim B; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+polbuffalo6,Buffalo STX Pursuit,,21,,Emergency,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Grille; Hood; Left fender; Roof; Ornaments; Arch cover; Aerials; Trim B; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+polcaracara,Caracara Pursuit,,19,,Emergency,Spoiler; Front bumper; Rear bumper; Exhaust; Grille; Hood; Left fender; Roof; Arch cover; Aerials; Trim B; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+polcoquette4,Coquette D10 Pursuit,,18,,Emergency,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Roof; Aerials; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+poldominator10,Dominator FX Interceptor,,20,,Emergency,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Arch cover; Trim B; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+poldorado,Dorado Cruiser,,19,,Emergency,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Trim B; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+polfaction2,Outreach Faction,,15,,Emergency,Exhaust; Hood; Hydraulics; Engine block; Air filter; Arch cover; Trim B; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+polgauntlet,Gauntlet Interceptor,,22,,Emergency,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Arch cover; Aerials; Trim B; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+polgreenwood,Greenwood Cruiser,,13,,Emergency,Exhaust; Frame; Hood; Arch cover; Trim B; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+police,Police Cruiser,,7,,Emergency,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+police2,Police Cruiser,,7,,Emergency,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+police3,Police Cruiser,,14,,Emergency,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Hood,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+police4,Unmarked Cruiser,,7,,Emergency,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+police5,Stanier LE Cruiser,,11,,Emergency,Arch cover; Aerials; Trim B; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+policeb,Police Bike,,,,Emergency,,,Needs D99 check
+policeb2,Police Bike,,14,,Emergency,Side skirts; Exhaust; Left fender; Arch cover; Aerials; Trim B; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+policeold1,Police Rancher,,,,Emergency,,,Needs D99 check
+policeold2,Police Roadcruiser,,,,Emergency,,,Needs D99 check
+policet,Police Transporter,,7,,Emergency,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+policet3,Burrito (Bail Enforcement),,11,,Emergency,Frame; Arch cover; Aerials; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+polimpaler5,Impaler SZ Cruiser,,20,,Emergency,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Grille; Hood; Left fender; Roof; Arch cover; Aerials; Trim B; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+polimpaler6,Impaler LX Cruiser,,19,,Emergency,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Grille; Hood; Left fender; Right fender; Arch cover; Trim B; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+polmav,Police Maverick,,,,Helicopter,Livery,,Needs D99 check
+polterminus,Terminus Patrol,,22,,Emergency,Spoiler; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Arch cover; Aerials; Trim B; Windows; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+pony,Pony,,7,,Van,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+pony2,Pony,,7,,Van,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+postlude,Postlude,,27,,Coupe,Spoiler; Front bumper; Rear bumper; Exhaust; Frame; Hood; Left fender; Roof; Vanity plates; Trim A; Dashboard; Door speakers; Seats; Steering wheel; Engine block; Struts; Arch cover; Windows; Doors; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+pounder,Pounder,,,,Commercial,,,Needs D99 check
+pounder2,Pounder Custom,,11,,Commercial,Spoiler; Frame; Right fender; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+powersurge,Powersurge,,16,,Motorcycle,Spoiler; Front bumper; Rear bumper; Frame; Grille; Hood; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+prairie,Prairie,,14,,Compact,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Hood; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+pranger,Park Ranger,,7,,Emergency,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+predator,Police Predator,,,,Boat,,,Needs D99 check
+premier,Premier,,11,,Sedan,Spoiler; Front bumper; Side skirts; Exhaust,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+previon,Previon,,33,,Coupe,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Vanity plates; Trim A; Dashboard; Dials; Door speakers; Seats; Steering wheel; Engine block; Air filter; Struts; Arch cover; Aerials; Windows; Doors; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+primo,Primo,,13,,Sedan,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Grille,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+primo2,Primo Custom,,31,,Sedan,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Grille; Hood; Plate holder; Vanity plates; Trim A; Ornaments; Dials; Steering wheel; Shifter; Plaques; Speakers; Trunk; Hydraulics; Engine block; Air filter; Aerials; Trim B; Tank; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+proptrailer,proptrailer,,,,Utility,,,Needs D99 check
+prototipo,X80 Proto,,11,,Super,Spoiler; Front bumper; Side skirts; Exhaust,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+pyro,Pyro,,,,Plane,Front bumper; Roof; Livery,,Needs D99 check
+r300,300R,,22,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Hood; Left fender; Right fender; Roof; Engine block; Air filter; Trim B; Windows; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+radi,Radius,,7,,Suv,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+raiden,Raiden,,13,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Hood; Left fender,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+raiju,F-160 Raiju,,,,Plane,Livery,,Needs D99 check
+raketrailer,Trailer,,,,Utility,,,Needs D99 check
+rallytruck,Dune,,8,,Service,Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+rancherxl,Rancher XL,,7,,Off Road,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+rancherxl2,Rancher XL,,7,,Off Road,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+rapidgt,Rapid GT,,11,,Sport,Spoiler; Exhaust; Frame; Hood,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+rapidgt2,Rapid GT,,10,,Sport,Spoiler; Exhaust; Hood,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+rapidgt3,Rapid GT Classic,,18,,Sport Classic,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+rapidgt4,Rapid GT X,,19,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+raptor,Raptor,,7,,Sport,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+ratbike,Rat Bike,,17,,Motorcycle,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Hood; Left fender; Right fender; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+ratel,Ratel,,12,,Off Road,Spoiler; Exhaust; Frame; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+ratloader,Rat-Loader,,13,,Muscle,Exhaust; Frame; Grille; Hood; Left fender; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+ratloader2,Rat-Truck,,12,,Muscle,Exhaust; Frame; Grille; Hood; Left fender,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+rcbandito,RC Bandito,,12,,Off Road,Frame; Left fender; Right fender; Struts; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+reaper,Reaper,,8,,Super,Spoiler,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+rebel,Rusty Rebel,,9,,Off Road,Front bumper; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+rebel2,Rebel,,7,,Off Road,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+rebla,Rebla GTS,,19,,Suv,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+reever,Reever,,14,,Motorcycle,Spoiler; Front bumper; Rear bumper; Exhaust; Frame; Grille; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+regina,Regina,,7,,Sedan,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+remus,Remus,,34,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Vanity plates; Trim A; Dashboard; Dials; Door speakers; Seats; Steering wheel; Trunk; Engine block; Air filter; Struts; Arch cover; Trim B; Tank; Doors; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+rentalbus,Rental Shuttle Bus,,,,Service,,,Needs D99 check
+retinue,Retinue,,18,,Sport Classic,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+retinue2,Retinue Mk II,,17,,Sport Classic,Spoiler; Front bumper; Rear bumper; Frame; Grille; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+revolter,Revolter,,8,,Sport,Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+rhapsody,Rhapsody,,12,,Compact,Spoiler; Front bumper; Exhaust; Hood; Left fender,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+rhinehart,Rhinehart,,18,,Sedan,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+rhino,Rhino Tank,,,,Military,,,Needs D99 check
+riata,Riata,,15,,Off Road,Front bumper; Rear bumper; Side skirts; Exhaust; Grille; Hood; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+riot,Police Riot,,,,Emergency,,,Needs D99 check
+riot2,RCV,,9,,Emergency,Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+ripley,Ripley,,,,Utility,,,Needs D99 check
+rocoto,Rocoto,,7,,Suv,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+rogue,Rogue,,,,Plane,Front bumper; Right fender; Livery,,Needs D99 check
+romero,Romero Hearse,,7,,Sedan,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+rrocket,Rampant Rocket,,9,,Motorcycle,Frame; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+rt3000,RT3000,,29,,Sport,Spoiler; Front bumper; Rear bumper; Exhaust; Grille; Hood; Left fender; Right fender; Roof; Vanity plates; Trim A; Dashboard; Door speakers; Seats; Steering wheel; Engine block; Air filter; Struts; Arch cover; Windows; Doors; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+rubble,Rubble,,,,Industrial,,,Needs D99 check
+ruffian,Ruffian,,11,,Motorcycle,Front bumper; Rear bumper; Exhaust; Frame,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+ruiner,Ruiner,,12,,Muscle,Spoiler; Front bumper; Exhaust; Hood; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+ruiner2,Ruiner 2000,,7,,Muscle,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+ruiner3,Ruiner,,7,,Muscle,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+ruiner4,Ruiner ZZ-8,,19,,Muscle,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+rumpo,Rumpo,,8,,Van,Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+rumpo2,Rumpo,,7,,Van,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+rumpo3,Rumpo Custom,,7,,Van,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+ruston,Ruston,,15,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+s80,S80RR,,13,,Super,Spoiler; Exhaust; Hood; Left fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+s95,S95,,19,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Frame; Hood; Left fender; Right fender; Roof; Shifter; Speakers; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+sabregt,Sabre Turbo,,15,,Muscle,Spoiler; Front bumper; Rear bumper; Exhaust; Frame; Grille; Hood; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+sabregt2,Sabre Turbo Custom,,28,,Muscle,Spoiler; Front bumper; Rear bumper; Exhaust; Frame; Grille; Hood; Plate holder; Vanity plates; Trim A; Ornaments; Dials; Steering wheel; Shifter; Plaques; Speakers; Trunk; Hydraulics; Engine block; Air filter; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+sadler,Sadler,,7,,Utility,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+sadler2,Sadler,,7,,Utility,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+sanchez,Sanchez (livery),,8,,Motorcycle,Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+sanchez2,Sanchez,,8,,Motorcycle,Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+sanctus,Sanctus,,15,,Motorcycle,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+sandking,Sandking XL,,12,,Off Road,Front bumper; Side skirts; Frame; Grille; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+sandking2,Sandking SWB,,12,,Off Road,Front bumper; Side skirts; Frame; Grille; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+savage,Savage,,,,Helicopter,,,Needs D99 check
+savestra,Savestra,,17,,Sport Classic,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+sc1,SC1,,14,,Super,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Hood; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+scarab,Apocalypse Scarab,,21,,Military,Front bumper; Side skirts; Exhaust; Frame; Grille; Right fender; Roof; Ornaments; Plaques; Air filter; Struts; Arch cover; Aerials; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+scarab2,Future Shock Scarab,,21,,Military,Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Right fender; Roof; Ornaments; Air filter; Struts; Arch cover; Aerials; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+scarab3,Nightmare Scarab,,21,,Military,Front bumper; Side skirts; Exhaust; Frame; Grille; Right fender; Roof; Ornaments; Plaques; Air filter; Struts; Arch cover; Aerials; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+schafter2,Schafter,,15,,Sedan,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Grille; Hood; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+schafter3,Schafter V12,,14,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Hood; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+schafter4,Schafter LWB,,14,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Hood; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+schafter5,Schafter V12 (Armored),,14,,Sedan,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Hood; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+schafter6,Schafter LWB (Armored),,14,,Sedan,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Hood; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+schlagen,Schlagen GT,,19,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+schwarzer,Schwartzer,,18,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+scorcher,Scorcher,,,,Cycle,,,Needs D99 check
+scramjet,Scramjet,,8,,Super,Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+scrap,Scrap Truck,,,,Utility,,,Needs D99 check
+seabreeze,Seabreeze,,,,Plane,Front bumper; Right fender; Livery,,Needs D99 check
+seashark,Seashark,,,,Boat,,,Needs D99 check
+seashark2,Seashark,,,,Boat,,,Needs D99 check
+seashark3,Seashark,,,,Boat,,,Needs D99 check
+seasparrow,Sea Sparrow,,,,Helicopter,,,Needs D99 check
+seasparrow2,Sparrow,,,,Helicopter,Front bumper,,Needs D99 check
+seasparrow3,Sparrow,,,,Helicopter,,,Needs D99 check
+seminole,Seminole,,7,,Suv,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+seminole2,Seminole Frontier,,20,,Suv,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Arch cover; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+sentinel,Sentinel XS,,20,,Coupe,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Hood; Left fender; Right fender; Roof; Shifter; Speakers; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+sentinel2,Sentinel,,13,,Coupe,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Hood,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+sentinel3,Sentinel,,18,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+sentinel4,Sentinel Classic Widebody,,32,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Roof; Trim A; Dashboard; Door speakers; Seats; Steering wheel; Engine block; Air filter; Struts; Arch cover; Aerials; Trim B; Tank; Windows; Doors; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+sentinel5,Sentinel GTS,,20,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Arch cover; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+sentinel6,Sentinel XS4,,16,,Sedan,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Grille; Hood; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+serrano,Serrano,,13,,Suv,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Grille,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+seven70,Seven-70,,10,,Sport,Spoiler; Side skirts; Exhaust,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+shamal,Shamal,,,,Plane,Livery,,Needs D99 check
+sheava,ETR1,,14,,Super,Spoiler; Front bumper; Rear bumper; Exhaust; Hood; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+sheriff,Sheriff Cruiser,,7,,Emergency,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+sheriff2,Sheriff SUV,,7,,Emergency,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+shinobi,Shinobi,,13,,Motorcycle,Front bumper; Side skirts; Exhaust; Frame; Hood; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+shotaro,Shotaro,,8,,Motorcycle,Front bumper,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+skylift,Skylift,,,,Helicopter,,,Needs D99 check
+slamtruck,Slamtruck,,14,,Utility,Front bumper; Side skirts; Exhaust; Grille; Hood; Right fender; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+slamvan,Slamvan,,7,,Muscle,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+slamvan2,Lost Slamvan,,7,,Muscle,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+slamvan3,Slamvan Custom,,29,,Muscle,Spoiler; Front bumper; Exhaust; Grille; Hood; Roof; Plate holder; Vanity plates; Trim A; Ornaments; Dashboard; Dials; Seats; Steering wheel; Shifter; Plaques; Hydraulics; Engine block; Air filter; Tank; Windows; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+slamvan4,Apocalypse Slamvan,,20,,Muscle,Rear bumper; Frame; Grille; Hood; Right fender; Plaques; Speakers; Air filter; Struts; Arch cover; Aerials; Trim B; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+slamvan5,Future Shock Slamvan,,18,,Muscle,Rear bumper; Frame; Grille; Right fender; Speakers; Air filter; Struts; Arch cover; Aerials; Trim B; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+slamvan6,Nightmare Slamvan,,20,,Muscle,Spoiler; Rear bumper; Frame; Grille; Hood; Right fender; Plaques; Air filter; Struts; Arch cover; Aerials; Trim B; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+sm722,SM722,,16,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+sovereign,Sovereign,,7,,Motorcycle,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+specter,Specter,,12,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+specter2,Specter Custom,,20,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Left fender; Dashboard; Dials; Door speakers; Seats; Steering wheel; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+speeder,Speeder,,,,Boat,,,Needs D99 check
+speeder2,Speeder,,,,Boat,,,Needs D99 check
+speedo,Speedo,,7,,Van,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+speedo2,Clown Van,,7,,Van,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+speedo4,Speedo Custom,,10,,Van,Frame; Right fender; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+speedo5,Speedo Custom,,10,,Van,Frame; Right fender; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+squaddie,Squaddie,,19,,Suv,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+squalo,Squalo,,,,Boat,,,Needs D99 check
+stafford,Stafford,,8,,Sedan,Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+stalion,Stallion,,7,,Muscle,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+stalion2,Burger Shot Stallion,,7,,Muscle,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+stanier,Stanier,,7,,Sedan,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+starling,LF-22 Starling,,,,Plane,Front bumper; Exhaust; Right fender; Roof; Livery,,Needs D99 check
+stinger,Stinger,,7,,Sport Classic,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+stingergt,Stinger GT,,7,,Sport Classic,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+stingertt,Itali GTO Stinger TT,,22,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Shifter; Speakers; Trim B; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+stockade,Stockade,,,,Commercial,,,Needs D99 check
+stockade3,Stockade,,,,Commercial,,,Needs D99 check
+stockade4,Bobcat Security Stockade,,,,Commercial,,,Needs D99 check
+stratum,Stratum,,7,,Sedan,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+streamer216,Streamer216,,,,Plane,Right fender; Livery,,Needs D99 check
+streiter,Streiter,,9,,Sport,Front bumper; Hood,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+stretch,Stretch,,7,,Sedan,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+strikeforce,B-11 Strikeforce,,,,Plane,Front bumper; Right fender; Livery,,Needs D99 check
+stromberg,Stromberg,,,,Sport Classic,,,Needs D99 check
+stryder,Stryder,,10,,Motorcycle,Rear bumper; Exhaust; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+stunt,Mallard,,,,Plane,Livery,,Needs D99 check
+submersible,Submersible,,,,Boat,,,Needs D99 check
+submersible2,Kraken,,,,Boat,,,Needs D99 check
+sugoi,Sugoi,,17,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Grille; Hood; Left fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+sultan,Sultan,,15,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Hood; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+sultan2,Sultan Classic,,19,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+sultan3,Sultan RS Classic,,29,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Trim A; Dashboard; Dials; Door speakers; Engine block; Air filter; Struts; Arch cover; Aerials; Trim B; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+sultanrs,Sultan RS,,32,,Super,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Roof; Trim A; Ornaments; Dashboard; Dials; Door speakers; Seats; Steering wheel; Engine block; Air filter; Struts; Arch cover; Aerials; Trim B; Windows; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+suntrap,Suntrap,,,,Boat,,,Needs D99 check
+superd,Super Diamond,,7,,Sedan,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+supervolito,SuperVolito,,,,Helicopter,,,Needs D99 check
+supervolito2,SuperVolito Carbon,,,,Helicopter,,,Needs D99 check
+surano,Surano,,13,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Hood,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+surfer,Surfer,,7,,Van,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+surfer2,Surfer,,7,,Van,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+surfer3,Surfer Custom,,19,,Van,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+surge,Surge,,11,,Sedan,Spoiler; Front bumper; Rear bumper; Side skirts,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+suzume,Suzume,,15,,Super,Spoiler; Front bumper; Rear bumper; Side skirts; Frame; Hood; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+swift,Swift,,,,Helicopter,Livery,,Needs D99 check
+swift2,Swift Deluxe,,,,Helicopter,Livery,,Needs D99 check
+swinger,Swinger,,15,,Sport Classic,Front bumper; Side skirts; Exhaust; Frame; Grille; Hood; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+t20,T20,,13,,Super,Front bumper; Rear bumper; Side skirts; Exhaust; Hood; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+taco,Taco Van,,,,Van,,,Needs D99 check
+tahoma,Tahoma Coupe,,15,,Muscle,Front bumper; Rear bumper; Exhaust; Grille; Hood; Left fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+tailgater,Tailgater,,16,,Sedan,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Grille; Hood; Left fender; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+tailgater2,Tailgater S,,34,,Sedan,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Plate holder; Vanity plates; Trim A; Dashboard; Door speakers; Seats; Steering wheel; Engine block; Air filter; Struts; Arch cover; Aerials; Trim B; Tank; Doors; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+taipan,Taipan,,16,,Super,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Hood; Left fender; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+tampa,Tampa,,15,,Muscle,Spoiler; Front bumper; Rear bumper; Exhaust; Frame; Grille; Hood; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+tampa2,Drift Tampa,,8,,Sport,Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+tampa3,Weaponized Tampa,,11,,Muscle,Frame; Hood; Right fender; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+tampa4,Tampa GT,,18,,Muscle,Spoiler; Front bumper; Rear bumper; Exhaust; Grille; Hood; Left fender; Roof; Shifter; Speakers; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+tanker,Trailer,,,,Utility,,,Needs D99 check
+tanker2,tanker2,,,,Utility,,,Needs D99 check
+tankercar,Freight Train,,,,Rail,,,Needs D99 check
+taxi,Taxi,,7,,Service,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+technical,Technical,,7,,Off Road,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+technical2,Technical Aqua,,,,Off Road,,,Needs D99 check
+technical3,Technical Custom,,11,,Off Road,Frame; Grille; Right fender; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+tempesta,Tempesta,,14,,Super,Spoiler; Front bumper; Side skirts; Exhaust; Frame; Hood; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+tenf,10F,,19,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+tenf2,10F Widebody,,27,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Grille; Hood; Left fender; Right fender; Roof; Vanity plates; Trim A; Dashboard; Door speakers; Seats; Steering wheel; Arch cover; Aerials; Trim B; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+terbyte,Terrorbyte,,8,,Commercial,Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+terminus,Terminus,,22,,Off Road,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Arch cover; Trim B; Windows; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+tezeract,Tezeract,,12,,Super,Spoiler; Front bumper; Rear bumper; Frame; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+thrax,Thrax,,17,,Super,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+thrust,Thrust,,10,,Motorcycle,Exhaust; Frame; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+thruster,Thruster,,,,Military,Front bumper; Exhaust; Livery,,Needs D99 check
+tigon,Tigon,,14,,Super,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+tiptruck,Tipper,,,,Industrial,,,Needs D99 check
+tiptruck2,Tipper,,,,Industrial,,,Needs D99 check
+titan,Titan,,,,Plane,,,Needs D99 check
+titan2,Titan 250 D,,,,Plane,Front bumper; Livery,,Needs D99 check
+toreador,Toreador,,,,Sport Classic,Spoiler; Front bumper; Rear bumper; Grille; Roof; Livery,,Needs D99 check
+torero,Torero,,15,,Sport Classic,Spoiler; Front bumper; Rear bumper; Exhaust; Grille; Hood; Right fender; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+torero2,Torero XO,,18,,Super,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+tornado,Tornado,,12,,Sport Classic,Front bumper; Exhaust; Hood; Left fender; Right fender,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+tornado2,Tornado,,12,,Sport Classic,Front bumper; Exhaust; Hood; Left fender; Right fender,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+tornado3,Tornado,,7,,Sport Classic,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+tornado4,Tornado,,7,,Sport Classic,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+tornado5,Tornado Custom,,30,,Sport Classic,Front bumper; Rear bumper; Exhaust; Hood; Right fender; Plate holder; Vanity plates; Trim A; Ornaments; Dashboard; Dials; Steering wheel; Shifter; Plaques; Trunk; Hydraulics; Engine block; Air filter; Arch cover; Aerials; Trim B; Tank; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+tornado6,Tornado Rat Rod,,9,,Sport Classic,Exhaust; Hood,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+toro,Toro,,,,Boat,,,Needs D99 check
+toro2,Toro,,,,Boat,,,Needs D99 check
+toros,Toros,,17,,Suv,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Grille; Hood; Left fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+tourbus,Tour Bus,,,,Service,,,Needs D99 check
+towtruck,Tow Truck,,,,Utility,,,Needs D99 check
+towtruck2,Tow Truck,,7,,Utility,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+towtruck3,Tow Truck,,,,Utility,,,Needs D99 check
+towtruck4,Tow Truck,,,,Utility,,,Needs D99 check
+tr2,Trailer,,,,Utility,,,Needs D99 check
+tr3,Trailer,,,,Utility,,,Needs D99 check
+tr4,Trailer,,,,Utility,,,Needs D99 check
+tractor,Tractor,,,,Utility,,,Needs D99 check
+tractor2,Fieldmaster,,,,Utility,,,Needs D99 check
+tractor3,Fieldmaster,,,,Utility,,,Needs D99 check
+trailerlarge,Mobile Operations Center,,,,Utility,Roof; Livery,,Needs D99 check
+trailerlogs,Trailer,,,,Utility,,,Needs D99 check
+trailers,Trailer,,,,Utility,,,Needs D99 check
+trailers2,Trailer,,,,Utility,,,Needs D99 check
+trailers3,Trailer,,,,Utility,,,Needs D99 check
+trailers4,Trailer,,,,Utility,,,Needs D99 check
+trailers5,Trailer,,,,Utility,,,Needs D99 check
+trailersmall,Trailer,,,,Utility,,,Needs D99 check
+trailersmall2,Anti-Aircraft Trailer,,,,Military,Livery,,Needs D99 check
+trash,Trashmaster,,,,Service,,,Needs D99 check
+trash2,Trashmaster,,,,Service,,,Needs D99 check
+trflat,Trailer,,,,Utility,,,Needs D99 check
+tribike,Whippet Race Bike,,,,Cycle,,,Needs D99 check
+tribike2,Endurex Race Bike,,,,Cycle,,,Needs D99 check
+tribike3,Tri-Cycles Race Bike,,,,Cycle,,,Needs D99 check
+trophytruck,Trophy Truck,,8,,Off Road,Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+trophytruck2,Desert Raid,,8,,Off Road,Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+tropic,Tropic,,,,Boat,,,Needs D99 check
+tropic2,Tropic,,,,Boat,,,Needs D99 check
+tropos,Tropos Rallye,,13,,Sport,Spoiler; Exhaust; Grille; Hood; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+tug,Tug,,,,Boat,,,Needs D99 check
+tula,Tula,,,,Plane,Front bumper; Exhaust; Right fender; Roof; Livery,,Needs D99 check
+tulip,Tulip,,13,,Muscle,Spoiler; Front bumper; Rear bumper; Exhaust; Hood; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+tulip2,Tulip M-100,,19,,Muscle,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+turismo2,Turismo Classic,,17,,Sport Classic,Spoiler; Front bumper; Side skirts; Exhaust; Hood; Left fender; Roof; Shifter; Speakers; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+turismo3,Turismo Omaggio,,20,,Super,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Trim B; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+turismor,Turismo R,,15,,Super,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+tvtrailer,Trailer,,,,Utility,,,Needs D99 check
+tvtrailer2,Trailer,,,,Utility,,,Needs D99 check
+tyrant,Tyrant,,11,,Super,Spoiler; Side skirts; Exhaust; Hood,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+tyrus,Tyrus,,10,,Super,Spoiler; Exhaust; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+uranus,Uranus LozSpeed,,19,,Sport Classic,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+utillitruck,Utility Truck,,,,Utility,,,Needs D99 check
+utillitruck2,Utility Truck,,,,Utility,,,Needs D99 check
+utillitruck3,Utility Truck,,,,Utility,,,Needs D99 check
+vacca,Vacca,,11,,Super,Spoiler; Exhaust; Frame; Hood,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+vader,Vader,,7,,Motorcycle,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+vagner,Vagner,,12,,Super,Spoiler; Front bumper; Exhaust; Hood; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+vagrant,Vagrant,,15,,Off Road,Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+valkyrie,Valkyrie,,,,Helicopter,,,Needs D99 check
+valkyrie2,Valkyrie MOD.0,,,,Helicopter,,,Needs D99 check
+vamos,Vamos,,17,,Muscle,Spoiler; Front bumper; Rear bumper; Exhaust; Frame; Grille; Hood; Left fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+vectre,Vectre,,30,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Hood; Left fender; Roof; Vanity plates; Trim A; Dashboard; Door speakers; Seats; Steering wheel; Engine block; Air filter; Struts; Arch cover; Aerials; Trim B; Doors; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+velum,Velum,,,,Plane,,,Needs D99 check
+velum2,Velum 5-Seater,,,,Plane,,,Needs D99 check
+verlierer2,Verlierer,,15,,Sport,Spoiler; Front bumper; Side skirts; Exhaust; Frame; Hood; Left fender; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+verus,Verus,,13,,Off Road,Spoiler; Exhaust; Frame; Grille; Hood; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+vestra,Vestra,,,,Plane,,,Needs D99 check
+vetir,Vetir,,7,,Military,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+veto,Veto Classic,,14,,Sport,Spoiler; Front bumper; Exhaust; Frame; Grille; Right fender; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+veto2,Veto Modern,,13,,Sport,Spoiler; Exhaust; Frame; Grille; Right fender; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+vigero,Vigero,,12,,Muscle,Spoiler; Exhaust; Frame; Hood; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+vigero2,Vigero ZX,,21,,Muscle,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Shifter; Speakers; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+vigero3,Vigero ZX Convertible,,21,,Muscle,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Shifter; Speakers; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+vigilante,Vigilante,,8,,Super,Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+vindicator,Vindicator,,11,,Motorcycle,Front bumper; Exhaust; Frame; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+virgo,Virgo,,14,,Muscle,Front bumper; Rear bumper; Exhaust; Frame; Grille; Hood; Left fender,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+virgo2,Virgo Classic Custom,,27,,Muscle,Exhaust; Frame; Grille; Plate holder; Vanity plates; Trim A; Ornaments; Dials; Steering wheel; Shifter; Plaques; Speakers; Trunk; Hydraulics; Engine block; Air filter; Aerials; Trim B; Tank; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+virgo3,Virgo Classic,,7,,Muscle,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+virtue,Virtue,,21,,Super,Spoiler; Front bumper; Rear bumper; Side skirts; Frame; Grille; Hood; Left fender; Right fender; Roof; Trim A; Aerials; Trim B; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+viseris,Viseris,,16,,Sport Classic,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+visione,Visione,,13,,Super,Spoiler; Front bumper; Rear bumper; Exhaust; Hood; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+vivanite,Vivanite,,20,,Suv,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Roof; Shifter; Speakers; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+vivanite2,Vivanite,,9,,Service,Grille; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+volatol,Volatol,,,,Plane,Front bumper; Right fender; Livery,,Needs D99 check
+volatus,Volatus,,,,Helicopter,,,Needs D99 check
+voltic,Voltic,,11,,Super,Spoiler; Front bumper; Side skirts; Hood,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+voltic2,Rocket Voltic,,7,,Super,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+voodoo,Voodoo Custom,,28,,Muscle,Front bumper; Exhaust; Frame; Grille; Plate holder; Vanity plates; Trim A; Ornaments; Dials; Steering wheel; Shifter; Plaques; Trunk; Hydraulics; Engine block; Air filter; Arch cover; Aerials; Trim B; Tank; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+voodoo2,Voodoo,,7,,Muscle,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+vorschlaghammer,Vorschlaghammer,,20,,Sedan,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Trim A; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+vortex,Vortex,,16,,Motorcycle,Spoiler; Front bumper; Side skirts; Exhaust; Frame; Hood; Left fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+vstr,V-STR,,18,,Sport,Spoiler; Front bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+warrener,Warrener,,16,,Sedan,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+warrener2,Warrener HKR,,32,,Sedan,Spoiler; Front bumper; Rear bumper; Exhaust; Frame; Grille; Hood; Left fender; Roof; Vanity plates; Trim A; Dashboard; Dials; Door speakers; Seats; Steering wheel; Engine block; Air filter; Struts; Arch cover; Aerials; Trim B; Tank; Doors; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+washington,Washington,,7,,Sedan,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+wastelander,Wastelander,,7,,Service,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+weevil,Weevil,,19,,Compact,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+weevil2,Weevil Custom,,26,,Muscle,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Roof; Trim A; Seats; Steering wheel; Shifter; Arch cover; Aerials; Windows; Doors; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+windsor,Windsor,,8,,Coupe,Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+windsor2,Windsor Drop,,7,,Coupe,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+winky,Winky,,18,,Off Road,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+wolfsbane,Wolfsbane,,18,,Motorcycle,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+woodlander,Woodlander,,20,,Suv,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Right fender; Roof; Shifter; Speakers; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+xa21,XA-21,,17,,Super,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+xls,XLS,,7,,Suv,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+xls2,XLS (Armored),,7,,Suv,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+xtreme,X-treme,,16,,Super,Spoiler; Front bumper; Rear bumper; Side skirts; Grille; Hood; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+yosemite,Yosemite,,16,,Muscle,Spoiler; Front bumper; Rear bumper; Side skirts; Frame; Grille; Hood; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+yosemite1500,Yosemite 1500,,18,,Off Road,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+yosemite2,Drift Yosemite,,18,,Muscle,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+yosemite3,Yosemite Rancher,,34,,Off Road,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Ornaments; Dials; Door speakers; Seats; Steering wheel; Shifter; Trunk; Engine block; Air filter; Arch cover; Aerials; Trim B; Tank; Windows; Doors; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+youga,Youga,,12,,Van,Front bumper; Exhaust; Frame; Hood; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+youga2,Youga Classic,,13,,Van,Spoiler; Side skirts; Exhaust; Frame; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+youga3,Youga Classic 4x4,,31,,Van,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Right fender; Roof; Trim A; Dashboard; Door speakers; Seats; Steering wheel; Trunk; Engine block; Arch cover; Aerials; Trim B; Tank; Windows; Doors; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+youga4,Youga Custom,,7,,Van,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+youga5,Youga Custom,,7,,Van,,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+z190,190z,,19,,Sport Classic,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+zeno,Zeno,,16,,Super,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Hood; Left fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+zentorno,Zentorno,,19,,Super,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+zhaba,Zhaba,,,,Off Road,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Left fender; Right fender; Roof; Livery,,Needs D99 check
+zion,Zion,,12,,Coupe,Spoiler; Exhaust; Frame; Hood; Roof,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+zion2,Zion Cabrio,,11,,Coupe,Spoiler; Exhaust; Frame; Hood,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+zion3,Zion Classic,,19,,Sport Classic,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+zombiea,Zombie Bobber,,17,,Motorcycle,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Hood; Left fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+zombieb,Zombie Chopper,,17,,Motorcycle,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Hood; Left fender; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+zorrusso,Zorrusso,,14,,Super,Spoiler; Front bumper; Exhaust; Grille; Hood; Roof; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+zr350,ZR350,,34,,Sport,Spoiler; Front bumper; Rear bumper; Side skirts; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Vanity plates; Trim A; Dashboard; Dials; Door speakers; Seats; Steering wheel; Engine block; Air filter; Struts; Arch cover; Aerials; Trim B; Windows; Doors; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+zr380,Apocalypse ZR380,,22,,Sport,Spoiler; Front bumper; Rear bumper; Exhaust; Frame; Hood; Left fender; Right fender; Ornaments; Air filter; Struts; Arch cover; Aerials; Trim B; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+zr3802,Future Shock ZR380,,24,,Sport,Spoiler; Front bumper; Rear bumper; Exhaust; Frame; Grille; Hood; Left fender; Right fender; Roof; Ornaments; Air filter; Struts; Arch cover; Aerials; Trim B; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+zr3803,Nightmare ZR380,,22,,Sport,Spoiler; Front bumper; Rear bumper; Exhaust; Frame; Hood; Left fender; Right fender; Ornaments; Air filter; Struts; Arch cover; Aerials; Trim B; Livery,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+ztype,Z-Type,,11,,Sport Classic,Front bumper; Side skirts; Grille; Hood,Primary paint; Secondary paint; Pearlescent paint; Wheels; Window tint; Headlights; Neons,GTA reference estimate
+full_bp_flyers,Full BP Flyers,,,Standard,D99 custom,,,Owner reported under 20; exact count pending
